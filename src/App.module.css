@@ -1,0 +1,57 @@
+html, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #f5f7fa; 
+  display: flex;
+  justify-content: center;  
+  align-items: center;      
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+  width: 100%;
+  max-width: 380px;        
+  background: white;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.header {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 1.2rem 0;
+}
+
+.filters button {
+  padding: 6px 12px;
+  border: none;
+  background: #eee;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.filters button:hover {
+  background: #ddd;
+  transform: translateY(-1px);
+}
+
+.active {
+  background: #0078d7;
+  color: white;
+}
